@@ -6,7 +6,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 กำลังศึกษา อยู่ชั้นปีที่4 มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตขอนแก่น สาขาระบบสารสนเทศ คณะบริหารธุรกิจและเทคโนโลยีสารสนเทศ
 
-มีความถนัดในด้าน Frontend มากที่สุด รองลงมา FULL-STACK และ UX-UI DESIGN
+มีความถนัดในด้าน Frontend มากที่สุด รองลงมา FULL-STACK และ UX-UI DESIGN ชี่ยวชาญการพัฒนาระบบจอง (Booking Systems) และเว็บแอปพลิเคชัน
 
 * 🌍  I'm based in KhonKaen, Thailand
 

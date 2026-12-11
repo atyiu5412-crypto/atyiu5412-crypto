@@ -1,4 +1,4 @@
-# 💫 About Me: Hi MY Name  Norasee Khamhongs
+# 💫 About Me: Hi My Name  Norasee Khamhongs
 สวัสดีครับผมเป็น นักศึกษาชั้นปีที4 สาขาระบบสารสนเทศ คณะบริหารธุรกิจและเทคโนโลยีสารสนเทศ มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตขอนแก่น มีความถนัดหลักด้าน Frontend Development ควบคู่กับ Full-Stack Development และ Software Testing เชี่ยวชาญการพัฒนาระบบจอง (Booking Systems) และเว็บแอปพลิเคชันแบบครบวงจร มีประสบการณ์ฝึกงานในตำแหน่ง Frontend Developer ที่บริษัท อีสานดอทคอม จำกัด และทำงานฟรีแลนซ์ในตำแหน่ง Software Tester ร่วมกับทีม Thai Business Mate เพื่อตรวจสอบคุณภาพและความเสถียรของระบบ
 
 🌍 I'm based in Khon Kaen, Thailand 

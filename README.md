@@ -7,7 +7,9 @@
 
 มีประสบการณ์ฝึกงานในตำแหน่ง **Frontend Developer** ที่บริษัท อีสานดอทคอม จำกัด  
 และทำงานฟรีแลนซ์ในตำแหน่ง **Software Tester** ร่วมกับทีม **Thai Business Mate** เพื่อตรวจสอบคุณภาพและความเสถียรของระบบ <br>
-🌍 I'm based in Khon Kaen, Thailand
+
+
+<h3>🌍 I'm based in Khon Kaen, Thailand </h3>
 
 # 💻 Tech Stack:
 
